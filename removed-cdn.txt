@@ -133,6 +133,7 @@ dl.ubnt.com
 dns.corp.google.com
 docs.microsoft.com
 docs.oracle.com
+dora-control.cdnetworks.com
 downloadcenter.samsung.com
 download-cn.msi.com
 download.epicgames.com
@@ -320,6 +321,7 @@ qgadmin.qatp1.net
 qgadmin.qcpp1.net
 qgadmin.qpdp1.net
 qh.dlservice.microsoft.com
+qi.lenovo.com
 qualysapi.qatp1.net
 qualysapi.qcpp1.net
 qualysapi.qpdp1.net
@@ -413,6 +415,7 @@ test.gbugs-qa.chromium.org
 thinkcloud.lenovo.com
 tiles.xbox.com
 titlestorage.xboxlive.com
+tokyo.skypixel.com
 toolbarqueries.google.com
 tools.deploy.akamai.com
 tools.gss.akamai.com
