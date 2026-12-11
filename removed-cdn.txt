@@ -87,6 +87,7 @@ cn.razerzone.com
 cnupgrade.microsoft.com
 cn.windowssearch.com
 collaborate.akamai.com
+collaborateppe.download.prss.microsoft.com
 comments.xboxlive.com
 compass-ssl.xbox.com
 compass-ssl.xboxlive.com
@@ -282,6 +283,7 @@ momentum.akamai.com
 monitoring.qatp1.net
 monitoring.qcpp1.net
 monitoring.qpdp1.net
+msdn.download.prss.microsoft.com
 msgr.dlservice.microsoft.com
 msgruser.dlservice.microsoft.com
 msg.xboxlive.com
@@ -295,11 +297,13 @@ nxeassets.xbox.com
 ocsp2-lb.apple.com.akadns.net
 ocsp-data.us.cdnetworks.com
 ocsp-lb.apple.com.akadns.net
+ocsp.us.cdnetworks.com
 olay-cn.cdnpg.com
 orig-download.msi.com
 orig-liveupdate.msi.com
 owner-api.teslamotors.com
 pancake.cdn-apple.com.akadns.net
+partner.cdnetworks.com
 partner.globalsign.com
 p.cdn.persaas.dell.com
 pcsupport.lenovo.com
@@ -405,6 +409,7 @@ supportcenter.corp.google.com
 support.lenovo.com
 sup-ssh-relay2.corp.google.com
 sup-ssh-relay.corp.google.com
+surface.download.prss.microsoft.com
 swupdl.adobe.com
 synapse3ui-common-dev.razerzone.com
 synapse-x-assets-dev.razerzone.com
@@ -412,6 +417,7 @@ tcl.com.ru
 techstop.corp.google.com
 test.bugs-qa.chromium.org
 test.gbugs-qa.chromium.org
+test.qi.lenovo.com
 thinkcloud.lenovo.com
 tiles.xbox.com
 titlestorage.xboxlive.com
